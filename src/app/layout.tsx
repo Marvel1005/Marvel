@@ -6,6 +6,9 @@ export const metadata: Metadata = {
   title: "marvel. — Prathamesh Jadhav",
   description:
     "marvel. — Portfolio of Prathamesh Jadhav: full-stack web, design, development, automation, and AI systems.",
+  icons: {
+    icon: "/favicon.svg",
+  },
 };
 
 export default function RootLayout({
