@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120" width="100%" height="100%">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&amp;display=swap');
+      .brand-wordmark {
+        font-family: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+        font-style: italic;
+        font-size: 88px;
+        letter-spacing: -0.02em;
+        fill: #f8fafc;
+      }
+      .brand-dot {
+        fill: #818cf8;
+      }
+    </style>
+    <radialGradient id="dotAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Wordmark 'marvel.' -->
+  <text x="24" y="86" class="brand-wordmark">marvel<tspan class="brand-dot">.</tspan></text>
+</svg>
